@@ -18,7 +18,7 @@
               volumes.${volumeName}.volumeConfig = { };
               containers."beeper-${name}" = {
                 containerConfig = {
-                  image = "ghcr.io/beeper/bridge-manager:latest@sha256:ca0fc1211a982eb90e836fbf0ba0654e07ccc151a80320ac314b5bc80828c50a";
+                  image = "ghcr.io/beeper/bridge-manager:latest@sha256:97b9719dcaaad218648ae2379069980998d02f38ad6d5280155ffe5c4250a07e";
                   environments = {
                     BRIDGE_NAME = name;
                   };
