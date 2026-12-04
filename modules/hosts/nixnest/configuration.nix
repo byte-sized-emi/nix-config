@@ -6,6 +6,7 @@
       den.aspects.auto-update
       den.aspects.backup-registry
       den.aspects.cloudflared
+      den.aspects.nh
       den.aspects.podman
       den.aspects.server-default
       den.aspects.service

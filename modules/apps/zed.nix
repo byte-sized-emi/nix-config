@@ -34,38 +34,6 @@
               api_url = "https://api.neuralwatt.com/v1";
               available_models = [
                 {
-                  name = "deepseek-v4-flash";
-                  max_tokens = 1000000;
-                  max_output_tokens = 262000;
-                  max_completion_tokens = 100000;
-                  reasoning_effort = "medium";
-                  capabilities = {
-                    tools = true;
-                    images = false;
-                    parallel_tool_calls = true;
-                    prompt_cache_key = false;
-                    chat_completions = true;
-                    interleaved_reasoning = true;
-                    max_tokens_parameter = true;
-                  };
-                }
-                {
-                  name = "deepseek-v4-flash-flex";
-                  max_tokens = 1000000;
-                  max_output_tokens = 262000;
-                  max_completion_tokens = 100000;
-                  reasoning_effort = "medium";
-                  capabilities = {
-                    tools = true;
-                    images = false;
-                    parallel_tool_calls = true;
-                    prompt_cache_key = false;
-                    chat_completions = true;
-                    interleaved_reasoning = true;
-                    max_tokens_parameter = true;
-                  };
-                }
-                {
                   name = "deepseek-v4.1-flash";
                   max_tokens = 1000000;
                   max_output_tokens = 262000;
@@ -166,6 +134,7 @@
             };
           };
           agent = {
+            terminal_init_command = "pi";
             sandbox_permissions = {
               allow_unsandboxed = true;
               allow_all_hosts = true;

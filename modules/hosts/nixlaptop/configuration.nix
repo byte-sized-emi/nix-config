@@ -6,8 +6,9 @@
       den.aspects.auto-update.desktop
       den.aspects.fachschaft
       den.aspects.graphical
-      den.aspects.vpn
+      den.aspects.nh
       den.aspects.syncthing
+      den.aspects.vpn
       # den.aspects.cache-beacon
     ];
 

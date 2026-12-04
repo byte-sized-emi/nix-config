@@ -3,6 +3,7 @@
   den.aspects.nixdort = {
     includes = [
       den.aspects.auto-update
+      den.aspects.nh
       den.aspects.server-default
       den.aspects.ssh-server
       den.aspects.tailscale-server
