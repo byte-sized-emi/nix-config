@@ -41,7 +41,7 @@
 
           containers.mealie = {
             containerConfig = {
-              image = "ghcr.io/mealie-recipes/mealie:v3.27.0@sha256:cb6f7ccbfa0d369d1ff60e1652e66ff7fa81d6cc1a8560ce5542774b3be81999";
+              image = "ghcr.io/mealie-recipes/mealie:v3.32.0@sha256:6f4667d566bc75bc42104789bec345ec6eb0e1998af1685176be33c65b06d009";
               publishPorts = [ "127.0.0.1:${toString port}:9000" ];
               environments = {
                 PUID = "1000";
