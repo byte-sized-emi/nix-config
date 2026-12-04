@@ -96,6 +96,16 @@
                 "mealie_admins"
               ];
             };
+            nikola = {
+              displayName = "Nikola";
+              mailAddresses = [
+                "nikola@sso.byte-sized.fyi"
+                "nikola@byte-sized.fyi"
+              ];
+              groups = [
+                "mealie_users"
+              ];
+            };
             elias = {
               displayName = "Elias";
               mailAddresses = [
