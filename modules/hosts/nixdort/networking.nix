@@ -1,7 +1,14 @@
 {
   den.aspects.nixdort.nixos = {
+    services.resolved.enable = true;
+
     networking = {
       useDHCP = false;
+      nameservers = [
+        "100.100.100.100"
+        "8.8.8.8"
+        "1.1.1.1"
+      ];
       interfaces = {
         enp5s0 = {
           ipv4.addresses = [
