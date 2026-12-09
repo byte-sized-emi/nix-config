@@ -105,7 +105,7 @@
 
             immich-redis = {
               containerConfig = {
-                image = "docker.io/valkey/valkey:9.2@sha256:b0eef48ff6c2d8c4cf38a60e046171cf9693fb77f71d5b271f2c391f1b52c6f2";
+                image = "docker.io/valkey/valkey:9.2@sha256:1789cb9924bde095461d6d1f4543deefa5929aaff7808a86f4b8f0f275a60b91";
                 healthCmd = "redis-cli ping || exit 1";
                 networks = [ networks.immich.ref ];
                 networkAliases = [ "redis" ];
