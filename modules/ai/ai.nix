@@ -67,6 +67,7 @@
           "~/.cargo"
           "~/.npm"
           "~/.bun"
+          "~/go"
         ];
         readPaths = [ ];
         denyReadPaths = [

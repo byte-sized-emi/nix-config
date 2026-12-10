@@ -60,16 +60,16 @@
           enable = true;
           realName = "Emilia Jaser";
           address = "ejaser@fs04.ee.hm.edu";
-          userName = "ejaser";
+          userName = "ejaser@fs04.ee.hm.edu";
           thunderbird.enable = true;
           smtp = {
-            host = "smtp.fs04.ee.hm.edu";
+            host = "fs04.ee.hm.edu";
             port = 465;
             tls.enable = true;
             authentication = "plain";
           };
           imap = {
-            host = "imap.fs04.ee.hm.edu";
+            host = "fs04.ee.hm.edu";
             port = 993;
             tls.enable = true;
             authentication = "plain";

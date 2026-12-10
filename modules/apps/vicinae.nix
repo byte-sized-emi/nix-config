@@ -34,7 +34,7 @@
                 copy = "code";
                 action = "paste";
               };
-              "wifi-commander".preferences = {
+              "@dagimg-dot/wifi-commander".preferences = {
                 network-cli-tool = "nmcli";
               };
               clipboard.preferences = {
@@ -59,8 +59,8 @@
               extensionsRepo = pkgs.fetchFromGitHub {
                 owner = "vicinaehq";
                 repo = "extensions";
-                rev = "def646b3655e13759d2b0a7b9d605f55fe83a5f7";
-                sha256 = "sha256-xG2Nvdhl+lcguYzkAHf6RkHQpM8c3rbN0NDHUiwT4CA=";
+                rev = "85282aa0fee6a3b8563db89f1874833c9e33e231";
+                sha256 = "sha256-XMuPu1ycx4aXiBuxwabMSAMYGhimZaEvfkPSf0GgneY=";
               };
               mkVicinaeExtension =
                 name:
@@ -77,6 +77,7 @@
               (mkVicinaeExtension "niri")
               (mkVicinaeExtension "power-profile")
               (mkVicinaeExtension "zed-recents")
+              (mkVicinaeExtension "bitwarden")
               (config.lib.vicinae.mkRayCastExtension {
                 name = "gitmoji";
                 sha256 = "sha256-xYrn+dnKaA0ghCR32zTSpj0aPWH2Xp8yc4NZMLqukUA=";

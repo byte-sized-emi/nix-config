@@ -1,4 +1,8 @@
-{ apps, den, ... }:
+{
+  apps,
+  den,
+  ...
+}:
 {
   den.aspects.graphical = {
     includes = [
@@ -109,7 +113,7 @@
       };
     };
 
-    homeManager = { pkgs, ... }: {
+    homeManager = { pkgs, pkgsStable, ... }: {
       # programs.zsh.shellAliases.sudo = lib.mkForce "pkexec --keep-cwd";
 
       # ls /run/current-system/sw/share/applications # for global packages
@@ -154,24 +158,24 @@
       };
 
       home.packages = with pkgs; [
-        kdePackages.kate
-        kdePackages.filelight
-        discord
-        obsidian
         # spotify
-        signal-desktop
-        todoist-electron
-        xournalpp
-        wev
+        beeper
+        deezer-desktop
         element-desktop
-        vlc
-        libreoffice
         file
         jellyflix
-        plezy
-        deezer-desktop
+        kdePackages.filelight
+        kdePackages.kate
+        libreoffice
         mission-center
-        beeper
+        obsidian
+        pkgsStable.discord
+        pkgsStable.plezy
+        signal-desktop
+        todoist-electron
+        vlc
+        wev
+        xournalpp
       ];
     };
   };

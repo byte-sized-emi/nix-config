@@ -4,7 +4,10 @@
       { lib, pkgs, ... }:
       {
         programs.ssh.settings = {
-          "*".IdentityFile = "~/.ssh/id_byte_sized";
+          "*" = {
+            IdentityFile = "~/.ssh/id_byte_sized";
+            AddKeysToAgent = "2h";
+          };
           "Host github.com" = {
             IdentityFile = "~/.ssh/id_github";
           };

@@ -25,11 +25,24 @@ let
     aspect, it configures `perSystem` for the corresponding Home Manager configuration.
   '';
 
-  mkAspect = class: system: {
-    ${class}._module.args.perSystem = lib.mapAttrs (
-      name: input: (input.packages.${system} or input.legacyPackages.${system} or { })
-    ) inputs;
-  };
+  mkAspect =
+    class: system:
+    let
+      perSystem = lib.mapAttrs (
+        name: input: (input.packages.${system} or input.legacyPackages.${system} or { })
+      ) inputs;
+    in
+    {
+      ${class} = { pkgs, ... }: {
+        _module.args = {
+          inherit perSystem;
+          pkgsStable = import inputs.nixpkgs-stable {
+            system = pkgs.stdenv.hostPlatform.system;
+            config = pkgs.config;
+          };
+        };
+      };
+    };
 
   osAspect =
     { host }:
@@ -53,7 +66,7 @@ let
   homeAspect =
     { home }:
     {
-      name = "per-systtem/home";
+      name = "per-system/home";
     }
     // lib.optionalAttrs (home ? class) (mkAspect home.class home.system);
 in

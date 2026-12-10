@@ -12,6 +12,7 @@
       (den.batteries.user-shell "zsh")
     ]
     ++ lib.optionals (host.hostName == "nixlaptop") [
+      apps.rbw
       den.aspects.ai
       # den.aspects.anki
       den.aspects.fachschaft
