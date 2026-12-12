@@ -17,6 +17,7 @@
         trusted-public-keys = [
           "niri.cachix.org-1:Wv0OmO7PsuocRKzfDoJ3mulSl7Z6oezYhGhR+3W2964="
           "niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g="
+          "cache.byte-sized.fyi-1:UpWllcmp1x2jE4S54Rw0iGkxL6EeIUQXydLTwmdYbMs="
         ];
         experimental-features = [
           "nix-command"

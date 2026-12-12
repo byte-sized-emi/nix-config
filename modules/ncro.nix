@@ -28,9 +28,6 @@
       };
     };
 
-    # TODO:
-    # services.harmonia.cache.enable = true;
-
     # Point Nix at the proxy. By default the module appends every configured
     # upstream public_key/public_keys, plus the fallback_cache public keys when
     # fallback is enabled, to nix.settings.trusted-public-keys; set

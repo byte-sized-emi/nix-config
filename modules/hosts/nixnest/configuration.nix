@@ -18,13 +18,13 @@
       stacks.dawarich
       stacks.forgejo
       stacks.freshrss
+      stacks.harmonia
       stacks.hedgedoc
       stacks.homeassistant
       stacks.immich
       stacks.linktree
       stacks.mealie
       stacks.media
-      stacks.nix-serve
       stacks.nixsearch
       stacks.ntfy
       stacks.renovate
