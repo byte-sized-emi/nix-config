@@ -1,14 +1,15 @@
 { den, ... }:
 {
   den.aspects.nixlaptop = {
-    includes = [
-      den.aspects.auto-update
-      den.aspects.auto-update.desktop
-      den.aspects.fachschaft
-      den.aspects.graphical
-      den.aspects.nh
-      den.aspects.syncthing
-      den.aspects.vpn
+    includes = with den.aspects; [
+      auto-update
+      auto-update.desktop
+      fachschaft
+      graphical
+      ncro
+      nh
+      syncthing
+      vpn
       # den.aspects.cache-beacon
     ];
 

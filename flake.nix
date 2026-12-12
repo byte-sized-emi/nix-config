@@ -66,6 +66,14 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # tangled.url = "git+https://tangled.org/did:plc:j5hmlfdrwkvtxm7cjmu7j2is";
+    ncro = {
+      url = "git+https://github.com/manic-systems/ncro";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    sable = {
+      url = "git+https://git.sable.moe/SableClient/sable-next?ref=refs/tags/latest";
+      inputs.nixpkgs.follows = "nixpkgs-stable";
+    };
   };
 
   outputs =

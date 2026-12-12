@@ -6,8 +6,8 @@
         auto-optimise-store = true;
         warn-dirty = false;
         download-buffer-size = 524288000; # 500 MiB
-        max-substitution-jobs = 128;
-        http-connections = 128;
+        max-substitution-jobs = 64;
+        http-connections = 64;
         max-jobs = "auto";
         trusted-users = [ "@wheel" ];
         substituters = [
