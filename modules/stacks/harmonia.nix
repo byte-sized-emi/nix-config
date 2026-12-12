@@ -17,6 +17,18 @@
 
       networking.firewall.allowedTCPPorts = [ 5000 ];
 
+      # nixpkgs' avahi defaults disable all publishing, which makes the daemon
+      # reject the service record below with "Not permitted".
+      services.avahi = {
+        enable = true;
+        openFirewall = true;
+        settings.publish = {
+          disable-publishing = false;
+          disable-user-service-publishing = false;
+          publish-addresses = true;
+        };
+      };
+
       # harmonia does not register itself with avahi, and ncro discovers peers
       # by browsing _nix-serve._tcp.local, so the record is written by hand.
       environment.etc."avahi/services/harmonia.service".text = ''

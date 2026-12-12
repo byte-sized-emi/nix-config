@@ -80,7 +80,7 @@
       };
 
       nix.gc = {
-        automatic = true;
+        automatic = false;
         dates = "Fri 12:00";
         randomizedDelaySec = "15min";
         options = "--delete-older-than 10d"; # Delete generations older than 10 days
