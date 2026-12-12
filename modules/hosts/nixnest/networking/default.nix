@@ -38,6 +38,8 @@
       enable = true;
       nssmdns4 = true;
       openFirewall = true;
+      # podman veths and bridges otherwise each get their own announce traffic
+      settings.server.allow-interfaces = [ "enp2s0" ];
     };
 
     # Open ports in the firewall.

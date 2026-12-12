@@ -23,7 +23,11 @@
             public_key = "niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g=";
           }
         ];
-        discovery.enabled = true;
+        discovery = {
+          enabled = true;
+          discovery_time = "300s";
+          address_family = "ipv4";
+        };
         logging.timestamps = false;
       };
     };
