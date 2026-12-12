@@ -124,7 +124,7 @@
 
           # containers.piper = {
           #   containerConfig = {
-          #     image = "rhasspy/wyoming-piper:2.5.5";
+          #     image = "rhasspy/wyoming-piper:2.5.6";
           #     environments.TZ = "Europe/Berlin";
           #     publishPorts = [ "127.0.0.1:10200:10200" ];
           #     exec = "--voice de_DE-ramona-low";
