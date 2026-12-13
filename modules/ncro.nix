@@ -23,9 +23,11 @@
             public_key = "niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g=";
           }
         ];
+        cache.negative_ttl = "1m";
         discovery = {
           enabled = true;
-          discovery_time = "300s";
+          priority = 10; # cache.nixos.org is priority 10, lower is preferred
+          discovery_time = "60s";
           address_family = "ipv4";
         };
         logging.timestamps = false;

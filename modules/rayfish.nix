@@ -1,4 +1,4 @@
-{ inputs, lib, ... }:
+{ lib, ... }:
 {
   den.aspects.rayfish.nixos =
     { config, pkgs, ... }:
@@ -13,10 +13,7 @@
 
         package = lib.mkOption {
           type = lib.types.package;
-          default = inputs.rayfish-nixpkgs.legacyPackages.${pkgs.stdenv.hostPlatform.system}.rayfish;
-          defaultText = lib.literalExpression ''
-            inputs.rayfish-nixpkgs.legacyPackages.''${pkgs.stdenv.hostPlatform.system}.rayfish
-          '';
+          default = pkgs.rayfish;
           description = "The rayfish package providing the `ray` CLI and daemon.";
         };
 

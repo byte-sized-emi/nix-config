@@ -885,22 +885,6 @@
         "type": "github"
       }
     },
-    "rayfish-nixpkgs": {
-      "locked": {
-        "lastModified": 1796592150,
-        "narHash": "sha256-n42uNhHsgI3cX/Lfv3EQ8Z0JRYI18xdQos8NL13BrNM=",
-        "owner": "debtquity",
-        "repo": "nixpkgs",
-        "rev": "b4b17d127a680d2f0f2e414898e2206d471d7abb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "debtquity",
-        "ref": "init/pkgs/rayfish",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
         "cc-search": "cc-search",
@@ -921,7 +905,6 @@
         "pi": "pi",
         "pi-bwrap-sandbox": "pi-bwrap-sandbox",
         "quadlet-nix": "quadlet-nix",
-        "rayfish-nixpkgs": "rayfish-nixpkgs",
         "sable": "sable",
         "slippi": "slippi",
         "sops-nix": "sops-nix"
