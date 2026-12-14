@@ -19,6 +19,7 @@
     stacks.nw-usage
     # den.aspects.nixos-checks
     den.aspects.dev-shell
+    den.aspects.rayfish-generate
     # den.aspects.diagrams
   ];
 

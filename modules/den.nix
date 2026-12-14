@@ -18,40 +18,22 @@
   den.hosts.x86_64-linux = {
     nixlaptop = {
       users.emilia = { };
-      # ray = {
-      #   id = "db9bd2e0329935be585fdbe409c1c3bd546d0a324e1e4f3ff892dc3b2f536028";
-      #   networks.core.operator = true;
-      #   # identity secret is in secrets.yaml -> seeds /etc/rayfish/secret_key
-      #   hasSecret = true;
-      # };
     };
     nixda = {
       users.emilia = { };
-      # ray = {
-      #   id = "";
-      #   networks.core = { };
-      # };
     };
     nixnest = {
       users.emilia = { };
       ipv4 = "192.168.0.201";
-      # ray = {
-      #   id = "";
-      #   networks.core = { };
-      # };
     };
     nixdort = {
       users.emilia = { };
       ipv4 = "192.168.0.204";
-      # ray = {
-      #   id = "";
-      #   networks.core = { };
-      # };
     };
   };
 
   den.ray-networks = {
-    core.id = "a95d0d38f538157e1b1b5463320506a1feee724a7829782cec2585e9a81515a5";
+    core.id = "5c21f4725c63e9dd472f19c6042b73a5c83b1de04300a8de83c8df550ff09ac8";
   };
 
   den.schema.host.includes = [
