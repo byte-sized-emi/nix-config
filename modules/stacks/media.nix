@@ -10,6 +10,7 @@
       qbittorrentPath = "${stackPath}/qbittorrent";
       gluetunPath = "${stackPath}/gluetun";
       quiPath = "${stackPath}/qui";
+      audiobookshelfPath = "${stackPath}/audiobookshelf";
       dataPath = "/mnt/media";
       jellyfinPort = 8096;
       qbittorrentPort = 8097;
@@ -19,6 +20,7 @@
       flareSolverrPort = 8191;
       quiPort = 7476;
       quiMetricsPort = "9074";
+      audiobookshelfPort = 13378;
       inherit (config.users.users.media) uid;
       inherit (config.users.groups.media) gid;
     in
@@ -47,15 +49,17 @@
       };
 
       systemd.tmpfiles.rules = [
-        "d ${stackPath}                 0770 media media"
-        "d ${sonarrPath}                0770 media media"
-        "d ${radarrPath}                0770 media media"
-        "d ${prowlarrPath}              0770 media media"
-        "d ${qbittorrentPath}           0770 media media"
-        "d ${gluetunPath}               0770 media media"
-        "d ${quiPath}                   0770 media media"
-        "d ${jellyfinPath}/config       0770 media media"
-        "d ${jellyfinPath}/cache        0770 media media"
+        "d ${stackPath}                   0770 media media"
+        "d ${sonarrPath}                  0770 media media"
+        "d ${radarrPath}                  0770 media media"
+        "d ${prowlarrPath}                0770 media media"
+        "d ${qbittorrentPath}             0770 media media"
+        "d ${gluetunPath}                 0770 media media"
+        "d ${quiPath}                     0770 media media"
+        "d ${audiobookshelfPath}/config   0770 media media"
+        "d ${audiobookshelfPath}/metadata 0770 media media"
+        "d ${jellyfinPath}/config         0770 media media"
+        "d ${jellyfinPath}/cache          0770 media media"
 
         # dataPath is now mounted, which makes this scary
         # "d ${dataPath}/torrents/books   0775 media media"
@@ -83,6 +87,7 @@
       # │       ├── music
       # │       └── tv
       # └── media
+      #     ├── audiobooks
       #     ├── books
       #     ├── movies
       #     ├── music
@@ -109,6 +114,12 @@
         qui = {
           enable = true;
           port = quiPort;
+          internal.enable = true;
+        };
+        audiobook = {
+          enable = true;
+          port = audiobookshelfPort;
+          description = "Audiobookshelf audiobook server";
           internal.enable = true;
         };
         sonarr = {
@@ -177,6 +188,28 @@
               ];
               environments = {
                 JELLYFIN_PublishedServerUrl = "https://${config.settings.media.service_domain}";
+              };
+              networks = [ networks.media.ref ];
+            };
+            serviceConfig = {
+              Restart = "always";
+            };
+          };
+
+          containers.audiobookshelf = {
+            containerConfig = {
+              image = "ghcr.io/advplyr/audiobookshelf:latest";
+              user = "${toString uid}:${toString gid}";
+              publishPorts = [
+                "127.0.0.1:${toString audiobookshelfPort}:80/tcp"
+              ];
+              volumes = [
+                "${audiobookshelfPath}/config:/config"
+                "${audiobookshelfPath}/metadata:/metadata"
+                "${dataPath}/media/audiobooks:/audiobooks"
+              ];
+              environments = {
+                TZ = "Europe/Berlin";
               };
               networks = [ networks.media.ref ];
             };
