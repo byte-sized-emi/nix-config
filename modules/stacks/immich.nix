@@ -4,7 +4,7 @@
     let
       uploadLocation = "/var/immich/upload_location";
       # renovate: datasource=docker depName=ghcr.io/immich-app/immich-server
-      immichVersion = "v3.4.2";
+      immichVersion = "v3.4.3";
       stackPath = "/etc/stacks/immich";
       port = 2283;
     in

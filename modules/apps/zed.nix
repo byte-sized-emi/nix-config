@@ -28,6 +28,11 @@
         ];
 
         userSettings = {
+          git.autofetch = {
+            # fetch every 10 minutes to keep traffic down
+            interval_secs = 10 * 60;
+            enabled = true;
+          };
           markdown_preview.open_markdown_files_in_preview = true;
           language_models = {
             openai_compatible.NeuralWatt = {
