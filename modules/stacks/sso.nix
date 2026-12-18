@@ -117,7 +117,7 @@
                 "immich_users"
                 "mealie_users"
                 "git"
-                "hedgedocs_users"
+                "hedgedoc_users"
                 "media"
               ];
             };
@@ -131,7 +131,7 @@
                 "immich_users"
                 "mealie_users"
                 "git"
-                "hedgedocs_users"
+                "hedgedoc_users"
                 "media"
               ];
             };

@@ -13,6 +13,7 @@
     ]
     ++ lib.optionals (host.hostName == "nixlaptop") [
       apps.rbw
+      apps.irc
       den.aspects.ai
       # den.aspects.anki
       den.aspects.fachschaft
@@ -98,7 +99,7 @@
         usbutils
         borgbackup
         wl-clipboard-rs
-        kanidm_1_11
+        kanidm_1_12
       ];
 
       programs.home-manager.enable = true;
