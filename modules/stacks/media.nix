@@ -198,7 +198,7 @@
 
           containers.audiobookshelf = {
             containerConfig = {
-              image = "ghcr.io/advplyr/audiobookshelf:2.39.0@sha256:e7172e67329800de5fb0b9fe6e152e6bf568b5c5f7d28af427895610ca8d23a4";
+              image = "ghcr.io/advplyr/audiobookshelf:3.0.0@sha256:9f2c6ed529f7262bd511da56e14228985dd3241c50aa6fe721cd02ea1ea33bf2";
               publishPorts = [
                 "127.0.0.1:${toString audiobookshelfPort}:80/tcp"
               ];
