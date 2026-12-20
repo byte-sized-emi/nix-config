@@ -243,6 +243,8 @@
                 { spawn-at-startup = [ "firefox" ]; }
                 # { spawn-at-startup = [ "discord" ]; }
                 { spawn-at-startup = [ "beeper" ]; }
+                { spawn-at-startup = [ "halloy" ]; }
+                { spawn-at-startup = [ "sable" ]; }
                 { spawn-at-startup = [ "${pkgs.kdePackages.kwallet-pam}/libexec/pam_kwallet_init" ]; }
 
                 # TODO: Add window rule here to block out screencasts:

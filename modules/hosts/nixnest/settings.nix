@@ -3,6 +3,28 @@
     { lib, ... }:
     with lib;
     {
+      config.settings = rec {
+        domain = "byte-sized.fyi";
+        home.domain = "home.${domain}";
+        sso.domain = "sso.${domain}";
+        meals.domain = "meals.${domain}";
+        git.domain = "git.${domain}";
+        immich.domain = "images.${domain}";
+        secrets.domain = "secrets.${domain}";
+        linktree.domain = "links.${domain}";
+        services.domain = "service.${domain}";
+        ntfy.service_domain = "ntfy.${services.domain}";
+        meals.service_domain = "meals.${services.domain}";
+        cache.service_domain = "cache.${services.domain}";
+        media.service_domain = "media.${services.domain}";
+        dawarich.enable = true;
+        ingress_tunnel = "a7cff2a8-b287-4edc-94fd-35527c3c3858";
+        backup.local.interval = "03:00";
+        backup.interval = "Mon,Fri 02:00";
+        backup.prepare.interval = "Mon,Fri 01:20";
+        backup.prepare.interval_cron = "20 1 * * 1,5";
+      };
+
       options.settings = {
         domain = mkOption {
           type = types.str;
@@ -83,28 +105,6 @@
             };
           };
         };
-      };
-
-      config.settings = rec {
-        domain = "byte-sized.fyi";
-        home.domain = "home.${domain}";
-        sso.domain = "sso.${domain}";
-        meals.domain = "meals.${domain}";
-        git.domain = "git.${domain}";
-        immich.domain = "images.${domain}";
-        secrets.domain = "secrets.${domain}";
-        linktree.domain = "links.${domain}";
-        services.domain = "service.${domain}";
-        ntfy.service_domain = "ntfy.${services.domain}";
-        meals.service_domain = "meals.${services.domain}";
-        cache.service_domain = "cache.${services.domain}";
-        media.service_domain = "media.${services.domain}";
-        dawarich.enable = true;
-        ingress_tunnel = "a7cff2a8-b287-4edc-94fd-35527c3c3858";
-        backup.local.interval = "03:00";
-        backup.interval = "Mon,Fri 02:00";
-        backup.prepare.interval = "Mon,Fri 01:20";
-        backup.prepare.interval_cron = "20 1 * * 1,5";
       };
     };
 }

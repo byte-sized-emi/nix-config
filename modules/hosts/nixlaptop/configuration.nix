@@ -155,7 +155,7 @@
           window-rule = {
             _children = [
               { match._props.app-id = "dev.zed.Zed"; }
-              { match._props.app-id = "^obsidian$"; }
+              { match._props.app-id = "^md.obsidian.obsidian$"; }
               { open-on-workspace = "editor"; }
               { open-maximized = true; }
             ];
@@ -168,6 +168,8 @@
               { match._props.app-id = "^signal$"; }
               { match._props.app-id = "^BeeperTexts$"; }
               { match._props.app-id = "^thunderbird$"; }
+              { match._props.app-id = "^moe.sable.client$"; }
+              { match._props.app-id = "^halloy$"; }
               { open-on-workspace = "social"; }
               { open-maximized = true; }
             ];

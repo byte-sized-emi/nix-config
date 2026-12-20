@@ -12,7 +12,28 @@
               channel = "replace-pane";
               query = "replace-pane";
               server = "replace-pane";
+              buffer = "replace-pane";
             };
+            buffer = {
+              text_input.auto_format = "markdown";
+              click_channel_name = "replace-pane";
+              click_highlight = "replace-pane";
+              click_nickname = "replace-pane";
+              join_channel = "replace-pane";
+              open_internal = "replace-pane";
+              message_channel = "replace-pane";
+              message_user = "replace-pane";
+            };
+          };
+          notification = {
+            monitored_online.show = true;
+            monitored_offline.show = true;
+          };
+          buffer.server_messages = {
+            join.smart = 900;
+            part.smart = 900;
+            quit.smart = 900;
+            change_nick.smart = 900;
           };
           # emilia.irc (at) byte-sized.fyi
           servers = {

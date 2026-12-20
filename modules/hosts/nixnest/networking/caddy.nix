@@ -31,6 +31,14 @@
         	}
       '';
 
+      # try to get caddy to issue a single wildcard certificate.
+      virtualHosts."*.service.byte-sized.fyi".extraConfig = ''
+        	tls {
+        		dns cloudflare {env.CF_API_TOKEN}
+        	}
+          abort
+      '';
+
       # more virtualHosts are defined in nix/modules/nixos/service.nix
       # or directly in other services for more custom definitions
 
