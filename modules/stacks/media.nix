@@ -297,7 +297,7 @@
 
           containers.qui = {
             containerConfig = {
-              image = "ghcr.io/autobrr/qui:v1.37.0@sha256:898d89bd4bfd0fed52c1aa9a8bd0a138477d36954e39597d85733a441f5a084b";
+              image = "ghcr.io/autobrr/qui:v1.40.0@sha256:3f4eec9f569fe3196629908ad523e7850330ada13fda099be5ab8a8bba44cdad";
               user = "${toString uid}:${toString gid}";
               publishPorts = [
                 "127.0.0.1:${toString quiPort}:${toString quiPort}/tcp"
