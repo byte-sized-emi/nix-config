@@ -8,6 +8,11 @@
             IdentityFile = "~/.ssh/id_byte_sized";
             AddKeysToAgent = "2h";
           };
+          microvm-host-a = {
+            User = "admin";
+            ProxyJump = "nixnest";
+            HostName = "192.168.0.220";
+          };
           "Host github.com" = {
             IdentityFile = "~/.ssh/id_github";
           };

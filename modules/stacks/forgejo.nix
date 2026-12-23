@@ -77,7 +77,7 @@
 
       services.forgejo-runner = {
         instances.default = {
-          enable = true;
+          enable = false;
 
           secrets.server.connections.default.token_url =
             config.sops.secrets."forgejo/actionsRunnerToken".path;
