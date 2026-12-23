@@ -64,6 +64,7 @@
             ADAPTER = "twoqueue";
             HOST = "{\"size\":100, \"recent_ratio\":0.25, \"ghost_ratio\":0.5}";
           };
+          actions.ENABLED = false;
         };
 
         dump = {
