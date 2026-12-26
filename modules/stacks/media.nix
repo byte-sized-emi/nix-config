@@ -198,7 +198,7 @@
 
           containers.audiobookshelf = {
             containerConfig = {
-              image = "ghcr.io/advplyr/audiobookshelf:3.0.0@sha256:9f2c6ed529f7262bd511da56e14228985dd3241c50aa6fe721cd02ea1ea33bf2";
+              image = "ghcr.io/advplyr/audiobookshelf:3.0.1@sha256:e6a5a2e465f65b0aad71d098ef495531aa17ed17d48e09605f084de8f573c835";
               publishPorts = [
                 "127.0.0.1:${toString audiobookshelfPort}:80/tcp"
               ];
@@ -339,7 +339,7 @@
 
           containers.gluetun = {
             containerConfig = {
-              image = "ghcr.io/qdm12/gluetun:v3.41.3@sha256:fa19cc76b2af13d57a8d3dc3066f2ada061b1c761b8aecf989b3877c0486e027";
+              image = "ghcr.io/qdm12/gluetun:v3.41.4@sha256:b395fc6795b153dbbbee49e30a44b3684dc111e924d4ccdf0b48d9c42a40a3f6";
               addCapabilities = [
                 "NET_ADMIN"
                 "NET_RAW" # for ICMP listening

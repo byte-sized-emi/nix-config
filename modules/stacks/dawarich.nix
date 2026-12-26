@@ -6,7 +6,7 @@
         port = 3000;
         domain = "location.${config.settings.services.domain}";
         # renovate: datasource=docker depName=freikin/dawarich
-        version = "1.26.1";
+        version = "1.26.4";
       in
       {
         sops.secrets."dawarich/databasePassword" = { };
