@@ -29,6 +29,10 @@
 
         sops.secrets."comin-access-token" = { };
 
+        nixpkgs.overlays = [
+          inputs.comin.overlays.default
+        ];
+
         services.comin = {
           enable = true;
           submodules = true;
