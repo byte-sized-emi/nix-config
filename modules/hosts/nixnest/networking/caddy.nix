@@ -17,7 +17,7 @@
           [
             "github.com/caddy-dns/cloudflare@${cloudflareDnsVersion}"
           ];
-        hash = "sha256-rpvV/CHi6aqTqJbMtoSDuOUIENkhOdXwbOiXtOkJEmw=";
+        hash = "sha256-i43rOra4tvTQJzl9Zw+yQTLYwt37XxJWzsU9YG9Jev8=";
       };
       environmentFile = config.sops.secrets."caddy/secretsEnv".path;
       globalConfig = ''
