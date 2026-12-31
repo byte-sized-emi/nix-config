@@ -14,7 +14,20 @@
       ])
     ];
 
-    nixos = { config, ... }: {
+    nixos = { config, host, ... }: {
+      sops.secrets."rayfish/identities/${host.hostName}/secret-key" = { };
+
+      services.rayfish = {
+        enable = true;
+        secretFile = config.sops.secrets."rayfish/identities/${host.hostName}/secret-key".path;
+        networks = {
+          core = {
+            open = false;
+            roomId = den.ray-networks.core.id;
+          };
+        };
+      };
+
       boot.kernelModules = [ "ntsync" ];
       services.xserver.videoDrivers = [ "nvidia" ];
 

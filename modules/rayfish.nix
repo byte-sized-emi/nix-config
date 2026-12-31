@@ -99,6 +99,7 @@
             machine's identity. It is decoded once into
             `/etc/rayfish/secret_key`; an existing key is never overwritten.
             When null, the daemon generates its own identity on first start.
+            See ray-networks.nix for details on generating this.
           '';
         };
         networks = lib.mkOption {

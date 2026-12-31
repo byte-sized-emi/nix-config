@@ -29,7 +29,7 @@
         };
 
         services.rayfish = {
-          enable = false;
+          enable = true;
           secretFile = config.sops.secrets."rayfish/identities/${host.hostName}/secret-key".path;
           networks = {
             core = {
