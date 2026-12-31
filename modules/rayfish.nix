@@ -55,7 +55,7 @@
       };
 
       # Joining a restricted network only queues a request; the daemon keeps it
-      # pending and retries until the coordinator runs `ray accept`.
+      # pending and retries until the coordinator runs `ray requests <network> accept <name>`.
       joinNetworks = pkgs.writeShellApplication {
         name = "rayfish-join-networks";
         runtimeInputs = [
@@ -163,6 +163,10 @@
               "network-online.target"
               "NetworkManager.service"
               "systemd-resolved.service"
+            ];
+            path = with pkgs; [
+              iptables
+              iproute2
             ];
             serviceConfig = {
               ExecStart = "${cfg.package}/bin/ray daemon";
