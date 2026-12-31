@@ -6,6 +6,7 @@
       den.aspects.auto-update.desktop
       den.aspects.graphical
       den.aspects.nh
+      den.aspects.rayfish
       den.aspects.syncthing
       (den.batteries.unfree [
         "nvidia-x11"
