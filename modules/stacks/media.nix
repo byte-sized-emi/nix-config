@@ -198,7 +198,7 @@
 
           containers.audiobookshelf = {
             containerConfig = {
-              image = "ghcr.io/advplyr/audiobookshelf:3.0.0@sha256:9f2c6ed529f7262bd511da56e14228985dd3241c50aa6fe721cd02ea1ea33bf2";
+              image = "ghcr.io/advplyr/audiobookshelf:3.0.1@sha256:e6a5a2e465f65b0aad71d098ef495531aa17ed17d48e09605f084de8f573c835";
               publishPorts = [
                 "127.0.0.1:${toString audiobookshelfPort}:80/tcp"
               ];
@@ -297,7 +297,7 @@
 
           containers.qui = {
             containerConfig = {
-              image = "ghcr.io/autobrr/qui:v1.40.0@sha256:3f4eec9f569fe3196629908ad523e7850330ada13fda099be5ab8a8bba44cdad";
+              image = "ghcr.io/autobrr/qui:v1.41.0@sha256:27742658e1a3060db420a2e4a0de3f76d44ee1b81010e4b93754cf2fda7bf5a3";
               user = "${toString uid}:${toString gid}";
               publishPorts = [
                 "127.0.0.1:${toString quiPort}:${toString quiPort}/tcp"
@@ -339,7 +339,7 @@
 
           containers.gluetun = {
             containerConfig = {
-              image = "ghcr.io/qdm12/gluetun:v3.41.3@sha256:fa19cc76b2af13d57a8d3dc3066f2ada061b1c761b8aecf989b3877c0486e027";
+              image = "ghcr.io/qdm12/gluetun:v3.41.4@sha256:b395fc6795b153dbbbee49e30a44b3684dc111e924d4ccdf0b48d9c42a40a3f6";
               addCapabilities = [
                 "NET_ADMIN"
                 "NET_RAW" # for ICMP listening
